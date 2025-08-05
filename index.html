@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Ladrillos</title>
+  <style>
+    body {
+      background-color: orange;
+      font-family: Arial, sans-serif;
+    }
+
+    .formulario {
+      background-color: grey;
+      width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    .formulario h2 {
+      text-align: center;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .formulario label {
+      display: block;
+      margin-top: 10px;
+      color: white;
+    }
+
+    .formulario input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .formulario input[type="submit"] {
+      background-color: #28a745;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .formulario input[type="submit"]:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="formulario">
+    <h2>Formulario de Producción de Ladrillos</h2>
+    <form method="post">
+      <label for="fecha">Fecha de Producción</label>
+      <input type="date" id="fecha" name="fecha">
+
+      <label for="cantidad">Cantidad de Ladrillos</label>
+      <input type="number" id="cantidad" name="cantidad">
+
+      <label for="tipo">Tipo de Plástico</label>
+      <input type="text" id="tipo" name="tipo">
+
+      <label for="color">Color del Ladrillo</label>
+      <input type="color" id="color" name="color">
+
+      <label for="peso">Peso del Plástico (kg)</label>
+      <input type="number" id="peso" name="peso" step="0.01">
+
+      <label for="responsable">Responsable</label>
+      <input type="text" id="responsable" name="responsable">
+
+      <label for="costo">Costo ($)</label>
+      <input type="number" id="costo" name="costo" step="0.01">
+
+      <input type="submit" value="ENVIAR">
+    </form>
+  </div>
+
+</body>
+</html>
